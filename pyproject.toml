@@ -1,0 +1,22 @@
+[project]
+name = "llm-code-review"
+version = "0.1.0"
+description = "LLM cho Code Generation và Automated Code Review (DeepSeek-Coder-V2-Lite + RAG + AST)"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.40",
+    "python-dotenv",
+    "pydantic>=2",
+]
+
+[dependency-groups]
+dev = ["ruff", "pytest", "pre-commit"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

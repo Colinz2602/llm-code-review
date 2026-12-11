@@ -1,0 +1,27 @@
+# Môi trường
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Bí mật (KHÔNG BAO GIỜ commit)
+.env
+
+# Dữ liệu và artifact nặng
+data/raw/
+chroma_db/
+mlruns/
+wandb/
+*.gguf
+*.safetensors
+
+# Node (cho web/ và extension/ sau này)
+node_modules/
+dist/
+*.vsix
+
+# Khác
+.DS_Store
+.idea/
+.vscode/
