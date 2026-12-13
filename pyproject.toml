@@ -1,3 +1,4 @@
+
 [project]
 name = "llm-code-review"
 version = "0.1.0"
@@ -11,12 +12,19 @@ dependencies = [
 
 [dependency-groups]
 dev = ["ruff", "pytest", "pre-commit"]
+rag = [
+    "torch>=2.14.1",
+    "transformers>=5.20.2",
+]
 
 [tool.ruff]
 line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"*.ipynb" = ["E501", "E702"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
