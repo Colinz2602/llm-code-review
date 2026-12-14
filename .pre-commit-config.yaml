@@ -2,6 +2,8 @@ repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
     rev: v0.17.7
     hooks:
-      - id: ruff
+      - id: ruff-check          # tên mới; "ruff" là alias cũ như thông báo (legacy alias) đã nói
         args: [--fix]
+        exclude: ^serving/.*\.ipynb$
       - id: ruff-format
+        exclude: ^serving/.*\.ipynb$

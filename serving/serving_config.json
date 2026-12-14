@@ -1,0 +1,21 @@
+{
+  "vllm": "0.35.0",
+  "model": "TechxGenus/DeepSeek-Coder-V2-Lite-Instruct-AWQ",
+  "topology": "2 server độc lập: GPU0:8000, GPU1:8001",
+  "max_model_len": 4096,
+  "max_num_seqs": 32,
+  "gpu_memory_utilization": 0.88,
+  "dtype": "float16",
+  "enforce_eager": true,
+  "mla_disable_env": true,
+  "kv_cache_log": [
+    "(EngineCore pid=813) INFO 12-14 02:21:50 [kv_cache_utils.py:1218] GPU KV cache size: 11,776 tokens, Maximum concurrency for 4,096 tokens per request: 2.88x",
+    "(EngineCore pid=935) INFO 12-14 02:22:43 [kv_cache_utils.py:1218] GPU KV cache size: 11,776 tokens, Maximum concurrency for 4,096 tokens per request: 2.88x"
+  ],
+  "throughput_tok_s": {
+    "1_server_16_workers": 192.3,
+    "2_servers_32_workers": 367.2,
+    "bench": "64 request x 256 max_tokens, temperature 0.8, prompt ngắn"
+  },
+  "tp2_rejected": "AWQ group_size=64; layer 0 dense intermediate_size 10944/2=5472, 5472/64=85.5 -> không chia hết"
+}
