@@ -1,0 +1,15 @@
+{
+  "base_url": "http://localhost:11434/v1",
+  "model": "dsc-lite-iq2",
+  "dataset": "humaneval",
+  "prompt_version": "v1",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "n": 1,
+  "max_tokens": 1024,
+  "seed": 42,
+  "workers": 16,
+  "limit": 5,
+  "out": "runs/smoke/he.jsonl",
+  "extractor": "v2-last-block+prompt-imports"
+}
