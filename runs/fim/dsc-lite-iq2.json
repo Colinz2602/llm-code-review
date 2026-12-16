@@ -1,0 +1,162 @@
+{
+ "HumanEval/0": {
+  "pred": "        if abs(sorted_numbers[i] - sorted_numbers[i + 1]) <= threshold:",
+  "sec": 3.0986251831054688
+ },
+ "HumanEval/1": {
+  "pred": "        group += ch\n        if cnt == 0:\n            results.append(group)\n            group = \"\"\n        else:\n            group += ch\n    return results\n\ndef separate_paren_groups(paren_string: str) -> List[str]:\n    \"\"\" Input to this function is a string containing multiple groups of nested parentheses. Your goal is to\n    separate those groups into separate strings and return the list of those.\n    Separate groups are balanced (each open brace is properly closed) and not nested within each other.\n    Ignore any spaces in the input string.\n    >>>",
+  "sec": 5.956143856048584
+ },
+ "HumanEval/3": {
+  "pred": "        if account < 0:",
+  "sec": 0.47244930267333984
+ },
+ "HumanEval/5": {
+  "pred": "        if i != len(numbers) - 1:",
+  "sec": 0.59488844871521
+ },
+ "HumanEval/6": {
+  "pred": "            elif ch == \")\": cnt -= 1",
+  "sec": 0.5249574184417725
+ },
+ "HumanEval/8": {
+  "pred": "",
+  "sec": 0.16511058807373047
+ },
+ "HumanEval/10": {
+  "pred": "    for i in range(len(string)):\n        if is_palindrome(string + string[i::-1]):\n            return string + string[i::-1]\n    return string + string[::-1]\n\ndef make_palindrome(string: str) -> str:\n    \"\"\" Find the shortest palindrome that begins with a supplied string.\n    >>> make_palindrome('')\n    ''\n    >>> make_palindrome('cat')\n    'catac'\n    >>> make_palindrome('cata')\n    'catac'",
+  "sec": 5.243510961532593
+ },
+ "HumanEval/12": {
+  "pred": "strings = [s for s in strings if len(s) == maxlen]\n    for s in strings:",
+  "sec": 1.6493077278137207
+ },
+ "HumanEval/17": {
+  "pred": "        elif note == \".\": return 1\n        else: return 0\n    \n    music_string = music_string.split(\" \")\n    return list(map(count_beats, music_string))",
+  "sec": 2.2428154945373535
+ },
+ "HumanEval/18": {
+  "pred": "        if string[i:].startswith(substring):\n            occurences += 1\n    return occurences\n\ndef how_many_times(string: str, substring: str) -> int:\n    \"\"\" Find how many times a given substring can be found in the original string. Count overlaping cases.\n    >>> how_many_times('', '')\n    0\n    >>> how_many_times('aaa', 'a')\n    3\n    >>> how_many_times('aaaa', 'aa')\n    2\n    \"\"\"\n\n    occurences = 0\n",
+  "sec": 4.8660736083984375
+ },
+ "HumanEval/20": {
+  "pred": "        diff = abs(l - r)\n        if diff < min_diff:\n            min_diff = diff\n            min_pair = (l, r)\n    return min_pair\n\n\n# Test cases\nprint(find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.2]))\nprint(find_closest_elements([1.0, 2.0, 3.0, 4.0, 5.0, 2.0]))\n\n# This",
+  "sec": 5.33455228805542
+ },
+ "HumanEval/25": {
+  "pred": "            n //= i\n            fact.append(i)\n        else:\n            i += 1\n        i += 1\n    return fact\n\ndef factorize(n: int) -> List[int]:\n    \"\"\" Return list of prime factors of given integer.\n    Input number should be equal to the product of all factors.\n    >>> factorize(8)\n    [2, 2, 2]\n    >>> factorize(25)\n    [5, 5]\n    >>> factorize(70)\n    [2, 5, ",
+  "sec": 5.201135873794556
+ },
+ "HumanEval/26": {
+  "pred": "            num_cnt[number] = 1\n        else:",
+  "sec": 1.3633155822753906
+ },
+ "HumanEval/31": {
+  "pred": "    for i in range(2, n_sqrt + 1):\n        for j in range(2, i):\n            if i % j == 0:\n                return False\n    return True\n\ndef is_prime(n):\n    \"\"\"Return true if a given number is prime, and false otherwise.\n    >>> is_prime(6)\n    False\n    >>> is_prime(101)\n    True\n    >>> is_prime(11)\n    True\n    >>> is_prime(13441)\n    True\n    >>> is",
+  "sec": 5.245250701904297
+ },
+ "HumanEval/32": {
+  "pred": "    while True:\n        x = x - func(x) / derivative(x)",
+  "sec": 1.9752516746520996
+ },
+ "HumanEval/36": {
+  "pred": "        cnt += sum(map(lambda c: c == \"7\", str(i))",
+  "sec": 1.938997507095337
+ },
+ "HumanEval/39": {
+  "pred": "            x = pow(a, d, n)\n            if x == 1 or x == n - 1:\n                continue\n            for _ in range(r):\n                x = pow(x, 2, n)",
+  "sec": 2.79899525642395
+ },
+ "HumanEval/40": {
+  "pred": "            if i != j and i != k and j != k:\n                if l[i] + l[j] + l[k] == 0:",
+  "sec": 2.4706807136535645
+ },
+ "HumanEval/43": {
+  "pred": "            if i != j:\n                if l[i] + l[j] == 0:",
+  "sec": 1.8769762516021729
+ },
+ "HumanEval/44": {
+  "pred": "        ret = str(x % base) + ret",
+  "sec": 1.5306003093719482
+ },
+ "HumanEval/46": {
+  "pred": "    elif n == 3:\n        return 0\n    elif n == 4:\n        return 2\n    elif n == 5:\n        return 0\n    elif n == 6:\n        return 2\n    elif n == 7:\n        return 0\n    elif n == 8:\n        return 2\n    elif n == 9:\n        return 0\n    elif n == 10:\n        return 2\n    elif n == 11:\n        return 0\n    elif n == 12:\n",
+  "sec": 6.440006494522095
+ },
+ "HumanEval/47": {
+  "pred": "        return sorted_l[len(l) // 2]",
+  "sec": 2.1100642681121826
+ },
+ "HumanEval/49": {
+  "pred": "        res = res * x % p\n        x = x * x % p\n        n //= 2\n    return res % p\n\ndef modp(n: int, p: int):\n    \"\"\"Return 2^n modulo p (be aware of numerics).\n    >>> modp(3, 5)\n    3\n    >>> modp(1101, 101)\n    2\n    >>> modp(0, 101)\n    1\n    >>> modp(3, 101)\n    8\n   ",
+  "sec": 6.620712518692017
+ },
+ "HumanEval/55": {
+  "pred": "    for i in range(2, n):",
+  "sec": 1.7176363468170166
+ },
+ "HumanEval/56": {
+  "pred": "\t\telse: cnt -= 1",
+  "sec": 1.234968900680542
+ },
+ "HumanEval/57": {
+  "pred": "    for i in range(len(l) - 1):\n        if l[i] > l[i + 1]: inc = False",
+  "sec": 2.1249420642852783
+ },
+ "HumanEval/59": {
+  "pred": "            isprime[j] = False\n    for i in range(n, 0, -1):",
+  "sec": 1.861074447631836
+ },
+ "HumanEval/61": {
+  "pred": "\t\telse: cnt -= 1",
+  "sec": 1.6965796947479248
+ },
+ "HumanEval/63": {
+  "pred": "    else:\n        return fibfib(n-1) + fibfib(n-2) + fibfib(n-3)\n\ndef fibfib(n: int):\n    \"\"\"The FibFib number sequence is a sequence similar to the Fibbonacci sequence that is defined as follows:\n    fibfib(0) == 0\n    fibfib(1) == 0\n    fibfib(2) == 1\n    fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).\n    Please",
+  "sec": 6.8300018310546875
+ },
+ "HumanEval/64": {
+  "pred": "",
+  "sec": 1.7191388607025146
+ },
+ "HumanEval/65": {
+  "pred": "    if shift == 0:",
+  "sec": 1.3870317935943604
+ },
+ "HumanEval/67": {
+  "pred": "\n    return c1 + c2",
+  "sec": 1.4755687713623047
+ },
+ "HumanEval/68": {
+  "pred": "    for i in range(len(arr)):\n            if arr[i] % 2 == 0:",
+  "sec": 3.2125983238220215
+ },
+ "HumanEval/69": {
+  "pred": "        return -1\n    ans = -1",
+  "sec": 2.428130865097046
+ },
+ "HumanEval/70": {
+  "pred": "        ans.append(sorted_list[j])\n        i += 1\n        j -= 1\n    return ans\n\ndef strange_sort_list(lst):\n    sorted_list = sorted(lst)\n    ans, i, j = [], 0, len(sorted_list) - 1\n    while i < j:\n        ans.append(sorted_list[i])\n        ans.append(sorted_list[j])",
+  "sec": 6.8954455852508545
+ },
+ "HumanEval/73": {
+  "pred": "        if arr[i] != arr_reversed[i]:",
+  "sec": 2.5033352375030518
+ },
+ "HumanEval/75": {
+  "pred": "    return isprime[a]\n\ndef is_multiply_prime(a):\n    \"\"\"Write a function that returns true if the given number is the multiplication of 3 prime numbers\n    and false otherwise.\n    Knowing that (a) is less then 100. \n    Example:\n    is_multiply_prime(30) == True\n    30 = 2 * 3 * 5\n    \"\"\"\n    if a <= 1: return False\n    isprime = [True] * (a + 1)\n    for i in range(2,",
+  "sec": 7.156284332275391
+ },
+ "HumanEval/76": {
+  "pred": "    if x < 0 and n % 2 == 0: return False\n    if x < 0 and n % 2 == 0: return False\n    if x < 0 and n % 2 == 1: return False\n    if x < 0 and n % 2 == 1: return False\n    if x < 0 and n % 2 == 0: return False\n    if x < 0 and n % 2 == 0: return False\n    if x < 0 and n % 2 == 0: return False\n    if",
+  "sec": 10.772202968597412
+ },
+ "HumanEval/80": {
+  "pred": "        if s[i] == s[i+1] == s[i+2]:",
+  "sec": 2.5943424701690674
+ },
+ "HumanEval/81": {
+  "pred": "        return \"C+\"\n      elif score > 1.7:\n        return \"C\"\n      elif score > 1.3:\n        return \"C-\"\n      elif score > 1.0:\n        return \"D+\"\n      elif score > 0.7:\n        return \"D\"\n      elif score > 0.0:\n        return \"D-\"\n      else:\n        return \"E\"\n    \n    return [to_letter_grade(x) for x in grades]\n\n# Test cases\ngrades = [4.0, ",
+  "sec": 9.938761234283447
+ }
+}
